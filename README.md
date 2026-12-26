@@ -1,48 +1,38 @@
-# Olá, eu sou o Arthur Henrique 👋
+# Arthur Henrique 👋
 
-**Desenvolvedor Java Pleno** — Spring Boot, APIs REST e microsserviços.
-*Mid-Level Java Developer building back-end systems and REST APIs.*
+**Desenvolvedor Java Pleno · Mid-Level Java Developer**
+Spring Boot · APIs REST / REST APIs · Microsserviços / Microservices
 
-📍 São José de Ribamar, MA — trabalho remoto (Brasil e internacional)
-🌐 Portfólio: https://arthurhenrique.tech/
-💼 LinkedIn: https://www.linkedin.com/in/arthur-henrique-lopes/
-📧 arthurhenriquelopesf@gmail.com
+📍 São José de Ribamar, MA, Brasil — remoto / remote (BR & international)
+🌐 [arthurhenrique.tech](https://arthurhenrique.tech/) · 💼 [LinkedIn](https://www.linkedin.com/in/arthur-henrique-lopes/) · 📧 arthurhenriquelopesf@gmail.com
 
-## Sobre mim
+[Português](#português) · [English](#english)
 
-Desenvolvedor Java com atuação de ponta a ponta em produtos financeiros e plataformas web. Hoje na **Insi**, em squad dedicada à **Porto Seguro**, com responsabilidade sobre projeto próprio dentro do time — do levantamento de requisitos com as áreas de negócio à entrega e sustentação em produção.
+## Português
 
-Antes, atuei como **Backend AI Engineer na FlyRank AI** (Chicago, remoto, time distribuído de fala inglesa) e como **Engenheiro de Software Full-Stack na Midas Systems Development**. Cursando Sistemas de Informação no IFMA (previsão: início de 2028). Inglês C1 avançado.
+Desenvolvedor Java com atuação de ponta a ponta em produtos financeiros e plataformas web. Hoje na **Insi**, em squad dedicada à **Porto Seguro**, responsável por projeto próprio — do requisito com o negócio à sustentação em produção. Antes: **FlyRank AI** (Chicago, remoto, time em inglês) e **Midas Systems Development**. Sistemas de Informação no IFMA (previsão: início de 2028). Inglês C1.
+
+**Resultados:** −30% de bugs em produção com testes automatizados · +20% de interação em chatbot com LLM · +15% de precisão em pipeline LLM/OCR.
+
+## English
+
+Java developer working end to end on financial products and web platforms. Currently at **Insi**, in a squad dedicated to **Porto Seguro**, owning a project from business requirements to production support. Previously: **FlyRank AI** (Chicago, remote, English-speaking team) and **Midas Systems Development**. Studying Information Systems at IFMA (expected early 2028). English C1.
+
+**Results:** 30% fewer production bugs through automated testing · +20% chatbot interaction with LLM integration · +15% accuracy in an LLM/OCR pipeline.
 
 ## Stack
 
-- **Back-end:** Java, Spring Boot, Spring MVC, Spring Data, Spring Security, APIs REST, microsserviços, PostgreSQL/SQL
-- **Qualidade:** JUnit, Mockito, testes unitários e de integração, Swagger, revisão de código, SOLID, Clean Code
-- **Ferramentas:** Docker, Git, Gradle, Linux/Bash, Scrum/Kanban
-- **Front-end e mobile:** React, TypeScript, Flutter/Dart
-- **IA aplicada:** Python/FastAPI, integração com LLMs e OCR em chatbots e automação
+Java 17/21 · Spring Boot/MVC/Data/Security · REST APIs · PostgreSQL/SQL · JUnit/Mockito · Docker · Git · Swagger · React/TypeScript · Flutter/Dart · Python/FastAPI · LLM/OCR
 
-## Resultados
+## Projetos · Projects
 
-- Redução de **30% nos bugs** em produção na Midas, com testes automatizados e revisão de código
-- **+20% de interação** em chatbot com integração de LLM
-- **+15% de precisão** em pipeline de LLM/OCR
-
-## Projetos
-
-- **[Spectra](https://github.com/arthurqueri/Spectra)** — aplicativo desktop open-source, com pipeline de releases automatizado
-- **[cv-facil](https://github.com/arthurqueri/cv-facil)** — gerador de currículos com testes E2E
-- **[arthur-portfolio](https://github.com/arthurqueri/arthur-portfolio)** — meu portfólio em React + TypeScript, publicado em [arthurhenrique.tech](https://arthurhenrique.tech/)
-- **DistroWiki** — wiki/documentação sobre distribuições Linux
-
-## Em construção
-
-Projetos pessoais em andamento, com definição técnica e roadmap públicos:
-
-- **[payment-ledger-api](https://github.com/arthurqueri/payment-ledger-api)** — ledger financeiro com idempotência, consistência transacional e auditoria (Java 21, Spring Boot, PostgreSQL)
-- **[document-ai-pipeline](https://github.com/arthurqueri/document-ai-pipeline)** — extração de dados de documentos com OCR + LLM, confiança por campo e revisão humana (Spring Boot + FastAPI)
-- **[medical-scheduling-api](https://github.com/arthurqueri/medical-scheduling-api)** — agendamento de consultas com prevenção de conflito e JWT/RBAC (Java 21, Spring Boot, PostgreSQL)
+- **[payment-ledger-api](https://github.com/arthurqueri/payment-ledger-api)** — Ledger financeiro com idempotência e testes / Financial ledger with idempotency and tests *(MVP funcional / working MVP)*
+- **[Spectra](https://github.com/arthurqueri/Spectra)** — App desktop open-source / Open-source desktop app
+- **[cv-facil](https://github.com/arthurqueri/cv-facil)** — Gerador de currículos / Résumé builder
+- **[arthur-portfolio](https://github.com/arthurqueri/arthur-portfolio)** — Portfólio React + TypeScript / React + TypeScript portfolio
+- **[document-ai-pipeline](https://github.com/arthurqueri/document-ai-pipeline)** — OCR + LLM com revisão humana / OCR + LLM with human review *(em construção / in progress)*
+- **[medical-scheduling-api](https://github.com/arthurqueri/medical-scheduling-api)** — Agendamento com prevenção de conflito / Scheduling with conflict prevention *(em construção / in progress)*
 
 ---
 
-*Open to remote mid-level Java roles (Brazil & international). English C1.*
+*Aberto a vagas Java pleno remotas (Brasil e internacional) · Open to remote mid-level Java roles (Brazil & international).*
