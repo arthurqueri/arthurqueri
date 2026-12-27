@@ -27,6 +27,7 @@ Java 17/21 · Spring Boot/MVC/Data/Security · REST APIs · PostgreSQL/SQL · JU
 ## Projetos · Projects
 
 - **[payment-ledger-api](https://github.com/arthurqueri/payment-ledger-api)** — Ledger financeiro com idempotência e testes / Financial ledger with idempotency and tests *(MVP funcional / working MVP)*
+- **[pix-checkout-app](https://github.com/arthurqueri/pix-checkout-app)** — Checkout PIX full-stack Angular + Spring Boot, BR Code e webhook idempotente / Full-stack PIX checkout, Angular + Spring Boot, BR Code and idempotent webhook
 - **[Spectra](https://github.com/arthurqueri/Spectra)** — App desktop open-source / Open-source desktop app
 - **[cv-facil](https://github.com/arthurqueri/cv-facil)** — Gerador de currículos / Résumé builder
 - **[arthur-portfolio](https://github.com/arthurqueri/arthur-portfolio)** — Portfólio React + TypeScript / React + TypeScript portfolio
